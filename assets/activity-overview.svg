@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="246" viewBox="0 0 460 246" role="img" aria-labelledby="title desc">
+  <title id="title">Gro-J Activity Overview</title>
+  <desc id="desc">Public GitHub activity from January 1 to December 7, 2026. Code review 11% (38), Issues 10% (34), Pull requests 8% (28), Commits 71% (243).</desc>
+  <style>
+    .panel { fill: #f6f8fa; stroke: #d1d9e0; }
+    .grid { stroke: #b9c4ce; }
+    .series { stroke: #1a7f37; fill: #2da44e; }
+    .markers { fill: #f6f8fa; stroke: #1a7f37; }
+    .value { fill: #1f2328; font-size: 19px; font-weight: 700; }
+    .label { fill: #424a53; font-size: 13px; }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill: #151b23; stroke: #3d444d; }
+      .grid { stroke: #48515b; }
+      .series { stroke: #56d364; fill: #3fb950; }
+      .markers { fill: #151b23; stroke: #56d364; }
+      .value { fill: #f0f6fc; }
+      .label { fill: #aeb8c2; }
+    }
+  </style>
+  <rect class="panel" x="0.5" y="0.5" width="459" height="245" rx="12"/>
+  <g class="grid" fill="none">
+    <polygon points="230,54 299,123 230,192 161,123"/>
+    <polygon points="230,77 276,123 230,169 184,123"/>
+    <polygon points="230,100 253,123 230,146 207,123"/>
+    <path d="M230 54v138m-69-69h138"/>
+  </g>
+  <polygon class="series" points="230,115.36 236.84,123 230,128.63 181.12,123" fill-opacity=".24" stroke-width="2" stroke-linejoin="round"/>
+  <g class="markers" stroke-width="1.75">
+    <circle cx="230" cy="115.36" r="3"/>
+    <circle cx="236.84" cy="123" r="3"/>
+    <circle cx="230" cy="128.63" r="3"/>
+    <circle cx="181.12" cy="123" r="3"/>
+  </g>
+  <g text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">
+    <text class="value" x="230" y="29">11%</text>
+    <text class="label" x="230" y="47">Code review · 38</text>
+    <text class="value" x="380" y="113">10%</text>
+    <text class="label" x="380" y="131">Issues · 34</text>
+    <text class="value" x="230" y="209">8%</text>
+    <text class="label" x="230" y="227">Pull requests · 28</text>
+    <text class="value" x="80" y="113">71%</text>
+    <text class="label" x="80" y="131">Commits · 243</text>
+  </g>
+</svg>

@@ -69,6 +69,22 @@
 
 <br>
 
+## 🎮 Contribution Graph
+
+![Galaga 스타일의 GitHub 기여 그래프](./assets/arcade-contributions.svg)
+
+<br>
+
+## 📈 Activity Overview
+
+기여한 공개 저장소 · [HYUNDAI-AI-team6/mansa](https://github.com/HYUNDAI-AI-team6/mansa) · [Gro-J/network-server](https://github.com/Gro-J/network-server) · [bookok-e/bookok-api](https://github.com/bookok-e/bookok-api)
+
+![2026년 Gro-J 공개 기여 비율. Code review 11% (38), Issues 10% (34), Pull requests 8% (28), Commits 71% (243)](./assets/activity-overview.svg)
+
+2026.01.01–12.07 · [GitHub 공개 기여 활동](https://github.com/Gro-J#js-contribution-activity) 기준
+
+<br>
+
 ## 📫 Contact
 
 <div align="center">
