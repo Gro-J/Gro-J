@@ -73,6 +73,36 @@
 
 [![Gro-J의 GitHub 기여를 네온 도시로 그린 Skyline](./assets/skyline.svg)](https://github.com/pinkpixel-dev/skyline)
 
+### Skyline by Year
+
+<details>
+<summary>2026년 · 358건 (12월 7일 기준)</summary>
+
+![2026년 Gro-J의 공개 기여 358건을 그린 Skyline](./assets/skyline-2026.svg)
+
+</details>
+
+<details>
+<summary>2025년 · 141건</summary>
+
+![2025년 Gro-J의 공개 기여 141건을 그린 Skyline](./assets/skyline-2025.svg)
+
+</details>
+
+<details>
+<summary>2024년 · 6건</summary>
+
+![2024년 Gro-J의 공개 기여 6건을 그린 Skyline](./assets/skyline-2024.svg)
+
+</details>
+
+<details>
+<summary>2023년 · 1건</summary>
+
+![2023년 Gro-J의 공개 기여 1건을 그린 Skyline](./assets/skyline-2023.svg)
+
+</details>
+
 <br>
 
 ## 📈 Activity Overview
