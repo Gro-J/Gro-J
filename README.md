@@ -69,9 +69,9 @@
 
 <br>
 
-## 🎮 Contribution Graph
+## 🌃 Contribution Graph
 
-![Galaga 스타일의 GitHub 기여 그래프](./assets/arcade-contributions.svg)
+[![Gro-J의 GitHub 기여를 네온 도시로 그린 Skyline](./assets/skyline.svg)](https://github.com/pinkpixel-dev/skyline)
 
 <br>
 
