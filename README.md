@@ -111,54 +111,14 @@
 
 <br>
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### 🎬 AI Museum Content Generation Service
-
-> AI를 활용하여 박물관 콘텐츠를 자동 생성하는 서비스
-
-- **Role:** Backend Developer
-- **Team:** 5명
-- **Period:** 6 Weeks
-- **Result:** Techeer Bootcamp Hackathon 🥈 2nd Place
-- Django REST 기반 어플리케이션 개발
-- 비동기 영상 생성 파이프라인 구축
-- 외부 AI API 연동 및 장애 상황을 고려한 fallback 처리
-
-**Tech**
-
-`Django REST` `Docker` `Celery` `Redis` `RabbitMQ` `asyncio` `OAuth2`
-
-<br>
-
-### ⏱ Time-FIT
-
-> 사용자의 일정을 효율적으로 관리하기 위한 웹 서비스
-
-- **Role:** Backend Developer / Team Leader
-- REST API 설계 및 구현
-- 인증 / 인가 기능 개발
-- 데이터베이스 설계 및 서버 로직 구현
-- 팀 프로젝트 전체 개발 과정 관리
-
-**Tech**
-
-`Spring Boot` `Java` `MySQL` `REST API`
-
-<br>
-
-### 🗺 SuperPoint-SLAM
-
-> MobileNetV2 기반 SuperPoint 모델을 활용한 경량 SLAM 연구
-
-- SuperPoint 기반 Feature Extraction 모델 경량화
-- MobileNetV2 구조 활용
-- 모델 가중치 양자화 및 경량화 실험
-- **한국게임학회 논문 게재**
-
-**Tech**
-
-`Python` `PyTorch` `Deep Learning` `SLAM`
+| Project | Description | Tech | Links |
+| --- | --- | --- | --- |
+| [**🎬 MUSAÏQUE**](https://github.com/2025-Summer-Bootcamp-TeamA/backend) | 박물관 작품 사진과 설명으로 AI 해설 쇼츠를 생성하는 서비스<br>백엔드 개발 · 비동기 영상 생성 · 테커 해커톤 🥈 2위 | ![Django REST](https://img.shields.io/badge/Django%20REST-092E20?style=flat-square&logo=django&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-417A27?style=flat-square&logo=celery&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-C84D00?style=flat-square&logo=rabbitmq&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-A41E11?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white) | [![MUSAÏQUE 저장소](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/2025-Summer-Bootcamp-TeamA/backend) |
+| [**⏱ Time-FIT**](https://github.com/WEB-Time-FIT/Backend) | 시흥시 일자리 매칭 웹 서비스<br>팀 리딩 · 공고·지원 API 및 JWT 인증 구현 | ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3F781F?style=flat-square&logo=springboot&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) | [![Time-FIT 저장소](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/WEB-Time-FIT/Backend) |
+| [**🗺 SuperPoint-SLAM**](https://github.com/Gro-J/superpoint-slam) | MobileNetV2 기반 SuperPoint 모델을 활용한 경량 시각 SLAM 연구<br>모델 경량화·양자화 · 한국게임학회 논문 게재 | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-C43F2B?style=flat-square&logo=pytorch&logoColor=white) ![MobileNetV2](https://img.shields.io/badge/MobileNetV2-555555?style=flat-square) | [![SuperPoint-SLAM 저장소](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Gro-J/superpoint-slam) |
+| [**🛗 MANSA**](https://github.com/Gro-J/mansa) | 승강기 기술 사양서와 안전기준을 함께 검색하고 출처를 제시하는 RAG 서비스<br>PDF 추출·청킹·태그 생성·임베딩 검증 담당 | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyMuPDF](https://img.shields.io/badge/PyMuPDF-376A9A?style=flat-square) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-1C6C58?style=flat-square&logo=openai&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-6546BA?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) | [![MANSA 저장소](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Gro-J/mansa) |
 
 <br>
 
