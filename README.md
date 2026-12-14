@@ -61,20 +61,10 @@
 
 - 🌐 **GDG on Campus TUKorea 2025 운영총괄**
 
-- 📱 **시흥시 CE 공모전 — Mommadang 팀장**  
-  `Mobile Programming`
+- 📱 **시흥시 CE 공모전 — Mobile Service 'Mommadang' 팀장**  
 
-- 💻 **시흥시 CE 공모전 — Time-FIT 팀장**  
-  `Web Service Programming`
+- 💻 **시흥시 CE 공모전 — Web Service 'Time-FIT' 팀장**  
 
-<br>
-
-## 🌃 Contribution Graph
-
-[![Gro-J의 GitHub 기여를 네온 도시로 그린 Skyline](./assets/skyline.svg)](https://github.com/pinkpixel-dev/skyline)
-
-
-<br>
 
 ## 📈 Activity Overview
 
